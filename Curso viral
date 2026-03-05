@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Curso Viralizar nas Redes</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:linear-gradient(90deg,#6366f1,#9333ea);
+padding:40px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.02);
+}
+
+button{
+background:#6366f1;
+border:none;
+padding:10px 20px;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#4f46e5;
+}
+
+.video{
+display:none;
+margin-top:15px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+</style>
+
+<script>
+
+function abrir(id){
+var video = document.getElementById(id)
+
+if(video.style.display === "none"){
+video.style.display = "block"
+}else{
+video.style.display = "none"
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Curso Completo</h1>
+<p>Como Viralizar nas Redes Sociais Usando Apenas um Celular</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Módulo 1 – Entendendo o Algoritmo</h2>
+<p>Aprenda como as redes sociais escolhem quais vídeos viralizam.</p>
+<button onclick="abrir('v1')">Abrir Aula</button>
+
+<div id="v1" class="video">
+<p>O algoritmo analisa retenção, curtidas, comentários e compartilhamentos.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Módulo 2 – Gancho Viral</h2>
+<p>Os primeiros 3 segundos do vídeo são os mais importantes.</p>
+<button onclick="abrir('v2')">Abrir Aula</button>
+
+<div id="v2" class="video">
+<p>Use frases que gerem curiosidade e surpresa.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Módulo 3 – Estrutura de Vídeo Viral</h2>
+<p>Aprenda a fórmula usada pelos criadores que crescem rápido.</p>
+<button onclick="abrir('v3')">Abrir Aula</button>
+
+<div id="v3" class="video">
+<p>Gancho → Conteúdo rápido → Final surpreendente.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Módulo 4 – Apps para Criar Conteúdo</h2>
+<p>Aplicativos gratuitos para editar vídeos.</p>
+<button onclick="abrir('v4')">Abrir Aula</button>
+
+<div id="v4" class="video">
+<p>Use CapCut, Canva e outras ferramentas simples.</p>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>Curso de crescimento nas redes sociais</p>
+</footer>
+
+</body>
+</html>
